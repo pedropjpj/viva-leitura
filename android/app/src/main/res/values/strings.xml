@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Viva Leitura</string>
+    <string name="title_activity_main">Viva Leitura</string>
+    <string name="package_name">app.lovable.vivaleitura</string>
+    <string name="custom_url_scheme">app.lovable.vivaleitura</string>
+</resources>

@@ -1,0 +1,1 @@
+ALTER TABLE public.cells ADD COLUMN IF NOT EXISTS leader_whatsapp text;
